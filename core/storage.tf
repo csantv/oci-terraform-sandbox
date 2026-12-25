@@ -5,4 +5,6 @@ resource "oci_objectstorage_bucket" "main" {
   access_type    = "NoPublicAccess"
   bucket_scope   = "NAMESPACE"
   versioning     = "Enabled"
+
+  defined_tags = local.tags
 }
