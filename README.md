@@ -1,1 +1,18 @@
-# oci-terraform-sandbox
+# OCI Terraform Sandbox
+
+A personal sandbox for learning, experimenting, and exploring Infrastructure as Code (IaC) with Terraform on Oracle Cloud Infrastructure (OCI).
+
+## Objectives
+
+- Explore Terraform features and OCI services.
+- Experiment with infrastructure provisioning and automation.
+- Learn and apply Infrastructure as Code best practices.
+- Explore cloud architecture, security, and infrastructure management.
+
+## Disclaimer
+
+This repository is intended for learning and experimentation. Configurations may change frequently and are not intended for production use.
+
+## License
+
+This repository is licensed under the GNU General Public License v3.0 (GPL-3.0). See the [LICENSE](LICENSE) file for details.
