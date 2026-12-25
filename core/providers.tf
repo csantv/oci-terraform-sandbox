@@ -1,5 +1,6 @@
 locals {
   backend = jsondecode(file("${path.root}/../oci.tfbackend.json"))
+  os_ns   = local.backend["namespace"]
 }
 
 provider "oci" {

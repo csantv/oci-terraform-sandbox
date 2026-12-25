@@ -1,8 +1,3 @@
-output "os_ns" {
-  description = "Object storage namespace"
-  value       = var.os_namespace
-}
-
 output "tenancy_id" {
   value = var.tenancy_id
 }
