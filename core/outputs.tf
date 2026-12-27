@@ -18,6 +18,13 @@ output "tags" {
   }
 }
 
+output "kms" {
+  value = {
+    key   = oci_kms_key.main.id
+    vault = oci_kms_vault.main.id
+  }
+}
+
 output "ads" {
   description = "Availability domain list in order"
   value = {
