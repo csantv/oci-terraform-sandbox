@@ -17,3 +17,10 @@ output "tags" {
     }
   }
 }
+
+output "ads" {
+  description = "Availability domain list in order"
+  value = {
+    for k, v in data.oci_identity_availability_domain.main : k => v.name
+  }
+}
