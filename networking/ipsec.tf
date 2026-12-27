@@ -4,7 +4,7 @@ resource "oci_core_ipsec" "main" {
   compartment_id = oci_identity_compartment.main.id
   cpe_id         = each.value.id
   drg_id         = oci_core_drg.main.id
-  static_routes  = ["${var.on_premise_hosts[each.key]["private_ip"]}/32"]
+  static_routes  = var.on_premise_hosts[each.key]["routes"]
   display_name   = each.value.display_name
 }
 
